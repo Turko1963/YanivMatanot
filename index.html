@@ -9,6 +9,8 @@
 <meta name="keywords" content="מתנות, מתנה לבן זוג, מתנה לבת זוג, מתנה ליום נישואין, מתנה ליום הולדת, הדפסת תלת ממד, מתנות בהתאמה אישית, מנורת ליתופן, משלוח מתנות היום, מתנות תל אביב, מתנות גוש דן, מתנות שפלה, מתנה לזוג גאה">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#e8336d">
+<link rel="canonical" href="https://turko1963.github.io/YanivMatanot/">
+<meta property="og:url" content="https://turko1963.github.io/YanivMatanot/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="יניב מתנות">
@@ -458,6 +460,44 @@ footer a{text-decoration:none}footer a:hover{color:var(--sun)}
 <div class="df" id="df"></div>
 </aside>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="חלון"><div class="mbox" id="mbox"></div></div>
+<style>
+.stk{position:fixed;left:14px;top:50%;z-index:45;width:132px;height:132px;border:0;padding:0;background:none;cursor:pointer;transform:translateY(-50%) rotate(-10deg);filter:drop-shadow(0 12px 18px rgba(0,30,90,.35));animation:stkIn .7s cubic-bezier(.3,1.6,.5,1) 1s both,wob 5s ease-in-out 2s infinite}
+.stk svg{width:100%;height:100%;display:block}
+.stk:hover{transform:translateY(-50%) rotate(0) scale(1.06)}
+@keyframes stkIn{from{transform:translateY(-50%) rotate(-40deg) scale(0)}}
+@keyframes wob{0%,100%{rotate:0deg}50%{rotate:5deg}}
+.stk .cls{position:absolute;top:-4px;right:-4px;width:26px;height:26px;border-radius:50%;background:#fff;color:#0038b8;border:2px solid #0038b8;font:700 15px/22px Rubik;display:grid;place-items:center}
+@media(max-width:700px){.stk{width:88px;height:88px;top:auto;bottom:164px;left:8px;transform:rotate(-10deg)}.stk:hover{transform:rotate(0)}@keyframes stkIn{from{transform:rotate(-40deg) scale(0)}}}
+.mil{display:flex;gap:10px;align-items:flex-start;border:2px solid #0038b8;border-radius:16px;padding:12px;background:color-mix(in srgb,#0038b8 7%,var(--card));cursor:pointer}
+.mil input{width:22px;height:22px;accent-color:#0038b8;flex:none;margin-top:2px}
+.mil small{display:block;color:var(--mute)}
+</style>
+<button class="stk" id="stk" aria-label="הנחה לחיילים ולאנשי כוחות הביטחון – פרטים">
+<svg viewBox="0 0 140 140" aria-hidden="true">
+<path d="M70 4l9 8 12-3 5 11 12 2 1 12 11 6-3 12 8 9-8 9 3 12-11 6-1 12-12 2-5 11-12-3-9 8-9-8-12 3-5-11-12-2-1-12-11-6 3-12-8-9 8-9-3-12 11-6 1-12 12-2 5-11 12 3z" fill="#fff"/>
+<clipPath id="stc"><circle cx="70" cy="70" r="53"/></clipPath>
+<circle cx="70" cy="70" r="55" fill="#fff" stroke="#0038b8" stroke-width="3"/>
+<g clip-path="url(#stc)"><rect x="0" y="17" width="140" height="9" fill="#0038b8"/><rect x="0" y="114" width="140" height="9" fill="#0038b8"/></g>
+<path d="M70 37l8.5 14.7h-17zM70 56.6l-8.5-14.7h17z" fill="none" stroke="#0038b8" stroke-width="2.4"/>
+<text x="70" y="78" text-anchor="middle" font-family="Secular One, Rubik" font-size="21" fill="#0038b8" id="stkPct">10% הנחה</text>
+<text x="70" y="93" text-anchor="middle" font-family="Rubik" font-weight="700" font-size="11" fill="#0038b8">לחיילים ולכוחות</text>
+<text x="70" y="106" text-anchor="middle" font-family="Rubik" font-weight="700" font-size="11" fill="#0038b8">הביטחון</text>
+<path d="M104 118c8-2 14-8 16-16 2 8-6 18-16 16z" fill="#dfe6f5"/>
+</svg><span class="cls" data-x aria-hidden="true">×</span></button>
+<style>
+.wa{position:fixed;left:24px;bottom:24px;z-index:46;display:flex;align-items:center;gap:10px;text-decoration:none;direction:ltr}
+.wa i{position:relative;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 26px -10px rgba(10,120,60,.7);transition:transform .25s;flex:none}
+.wa i::before{content:"";position:absolute;inset:0;border-radius:50%;border:3px solid #25d366;animation:ring 2.4s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(1.6);opacity:0}}
+.wa:hover i{transform:scale(1.08) rotate(-6deg)}
+.wa svg{width:34px;height:34px}
+.wa span{direction:rtl;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:9px 14px;font-weight:500;font-size:15px;box-shadow:0 10px 24px -14px rgba(0,0,0,.4);white-space:nowrap;opacity:0;transform:translateX(-8px) scale(.9);transform-origin:left bottom;transition:opacity .35s,transform .35s;pointer-events:none}
+.wa.tip span,.wa:hover span{opacity:1;transform:none}
+@media(max-width:700px){.wa{left:12px;bottom:calc(92px + env(safe-area-inset-bottom))}.wa i{width:56px;height:56px}.wa span{font-size:14px}}
+</style>
+<a class="wa" id="wa" href="https://wa.me/972505584474" target="_blank" rel="noopener" aria-label="שיחה איתנו בוואטסאפ, 050-5584474">
+<i><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4C9.4 4 4 9.1 4 15.4c0 2.3.7 4.4 2 6.2L4.6 27.6l6.3-1.7c1.5.7 3.2 1.1 5.1 1.1 6.6 0 12-5.1 12-11.4S22.6 4 16 4z" fill="#fff"/><path d="M12.2 10.4c-.3-.6-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.9c.2.2 2.6 4.1 6.4 5.6 3.1 1.2 3.8 1 4.5.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.3-.7-.5l-2.4-1.2c-.3-.1-.6-.2-.8.2l-1.1 1.4c-.2.2-.4.3-.8.1-.4-.2-1.5-.6-2.9-1.8-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.4-.7.1-.3 0-.5 0-.7l-1.1-2.6z" fill="#25d366"/></svg></i>
+<span>שאלה? דברו איתנו בוואטסאפ</span></a>
 <div class="toast" id="toast" role="status"></div>
 <div class="mbar" id="mbar" aria-live="polite"><span><b id="mbT"></b><br><small id="mbN"></small></span><button class="btn" id="mbGo">לסל ולתשלום</button></div>
 
@@ -467,7 +507,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--sun)}
 const CONFIG={
   whatsapp:"972505584474", // לדוגמה "972501234567" – אם ריק, וואטסאפ יבקש לבחור איש קשר
   paymentUrl:"",          // כתובת עמוד תשלום של חברת הסליקה (Cardcom / Grow / Tranzila / PayPlus)
-  freeShipFrom:249, shipPrice:29
+  freeShipFrom:249, shipPrice:29,
+  milPct:10              // אחוז ההנחה לחיילים ולאנשי כוחות הביטחון
 };
 const CITIES=["תל אביב-יפו","רמת גן","גבעתיים","בני ברק","חולון","בת ים","הרצליה","רמת השרון","פתח תקווה","קריית אונו","אור יהודה","יהוד","גבעת שמואל","ראשון לציון","נס ציונה","רחובות","יבנה","גן יבנה","מזכרת בתיה","גדרה","לוד","רמלה","שוהם","באר יעקב","מודיעין"];
 const COLORS={"ורוד":"#e8336d","שמש":"#ffc93c","טורקיז":"#1fa39a","כחול":"#3a6fe0","כתום":"#ff8a3d","לבן":"#ece7e0","שחור":"#2b2630"};
@@ -513,6 +554,7 @@ const FAQ=[
 ["ממה עשויות המתנות?","רוב המתנות מודפסות מ־PLA, חומר שמופק ממקורות צמחיים כמו עמילן תירס. הוא חזק, נעים למגע ומתאים לשימוש בבית. החומר לא מיועד למגע עם מזון חם או למדיח."],
 ["איך עובדת מנורת הליתופן?","מדפיסים את התמונה כמשטח בעובי משתנה. כשהאור עובר דרכו, האזורים העבים כהים יותר והדקים בהירים יותר, וכך התמונה מתגלה רק כשהמנורה דולקת."],
 ["המתנות מתאימות לכל זוג?","בהחלט. יש לנו מתנות לבן זוג, לבת זוג, לזוג גברים ולזוג נשים, ובפסלון הזוג בוחרים בדיוק את הדמויות שמתאימות לכם."],
+["יש הנחה לחיילים ולאנשי כוחות הביטחון?","כן. חיילים בסדיר ובמילואים, שוטרים ואנשי כוחות הביטחון וההצלה מקבלים 10% הנחה על כל המתנות. מסמנים את האפשרות בקופה ומציגים תעודה בעת המסירה."],
 ["אפשר לצרף ברכה?","כן. בקופה יש שדה לברכה, ואנחנו כותבים אותה ביד על כרטיס שמצורף למתנה."],
 ["אפשר להחזיר מתנה?","מתנה שהודפסה בהתאמה אישית נוצרת במיוחד בשבילכם, ולכן לא ניתן לבטל אותה אחרי שנכנסה להדפסה. אם הגיע פגם, נדפיס אותה שוב בלי עלות."]
 ];
@@ -608,6 +650,9 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
 /* cart */
 const cust=()=>cart.some(i=>i.cu!==false);
 const eta=()=>cust()?"בסל יש מתנה בהתאמה אישית: ההזמנה תצא תוך עד 7 ימי עסקים":cut().msg;
+let mil=false;
+const disc=()=>mil?Math.round(sub()*CONFIG.milPct/100):0;
+const total=()=>sub()-disc()+ship();
 const sub=()=>cart.reduce((s,i)=>s+P.find(p=>p.id===i.id).p*i.q,0);
 const ship=()=>sub()>=CONFIG.freeShipFrom||!cart.length?0:CONFIG.shipPrice;
 function updCart(){
@@ -619,6 +664,11 @@ function updCart(){
 }
 $("#items").addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(!b)return;const i=cart[b.dataset.q];i.q+=+b.dataset.d;if(i.q<1)cart.splice(b.dataset.q,1);save();updCart()});
 $("#cartBtn").addEventListener("click",()=>{last=document.activeElement;drawer.classList.add("on");drawer.setAttribute("aria-hidden","false");ov.classList.add("on");drawer.querySelector(".x").focus()});
+$("#wa").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("היי יניב מתנות, אשמח לעזרה בבחירת מתנה");
+setTimeout(()=>{const w=$("#wa");w.classList.add("tip");setTimeout(()=>w.classList.remove("tip"),6000)},introDone||seen||RM?3000:9000);
+$("#stkPct").textContent=CONFIG.milPct+"% הנחה";
+$("#stk").addEventListener("click",e=>{if(e.target.closest("[data-x]")){$("#stk").remove();return}
+  openModal(`<div class="co"><svg viewBox="0 0 140 30" style="width:140px;justify-self:end" aria-hidden="true"><rect width="140" height="6" fill="#0038b8"/><rect y="24" width="140" height="6" fill="#0038b8"/></svg><h2 style="color:#0038b8">${CONFIG.milPct}% הנחה לחיילים ולאנשי כוחות הביטחון</h2><p style="font-size:17px;margin:0">תודה שאתם שומרים עלינו. חיילות וחיילים בסדיר ובמילואים, שוטרות ושוטרים, ואנשי כוחות הביטחון והצלה מקבלים ${CONFIG.milPct}% הנחה על כל המתנות.</p><p class="hint" style="font-size:15px;margin:0">איך מקבלים? מסמנים בקופה ״אני חייל/ת או איש/אשת כוחות הביטחון״, וההנחה יורדת מהסכום. בעת המסירה מציגים תעודה מתאימה.</p><a class="btn" href="#shop" data-close style="background:#0038b8">לבחירת מתנה</a></div>`)});
 $("#mbGo").addEventListener("click",()=>$("#cartBtn").click());
 function flyFrom(el){if(RM)return;const a=el.getBoundingClientRect(),b=$("#cartBtn").getBoundingClientRect(),h=document.createElement("span");h.className="fly";h.textContent="♥";h.style.left=a.left+a.width/2+"px";h.style.top=a.top+"px";document.body.appendChild(h);requestAnimationFrame(()=>{h.style.transform=`translate(${b.left+b.width/2-a.left-a.width/2}px,${b.top-a.top}px) scale(.5)`;h.style.opacity=".2"});setTimeout(()=>{h.remove();const c=$("#cartBtn");c.classList.remove("bounce");void c.offsetWidth;c.classList.add("bounce")},760)}
 if(!RM&&matchMedia("(hover:hover)").matches){
@@ -636,17 +686,21 @@ function checkout(){
   <div class="fld"><label for="ca">כתובת מלאה</label><input id="ca" autocomplete="street-address" placeholder="רחוב, מספר, דירה, קומה"></div>
   <div class="fld"><label for="cg">ברכה לכרטיס (לא חובה)</label><textarea id="cg" rows="2" maxlength="200"></textarea></div>
   <div class="paybox"><b>תשלום מאובטח</b><div class="pay" style="margin-top:8px"><span>כרטיס אשראי</span><span>Bit</span><span>Apple Pay</span><span>Google Pay</span></div><p class="hint" style="margin:8px 0 0">${CONFIG.paymentUrl?"תועברו לעמוד התשלום המאובטח של חברת הסליקה.":"אחרי שליחת ההזמנה נחזור אליכם עם קישור לתשלום מאובטח."} פרטי כרטיס אשראי לא נשמרים באתר.</p></div>
-  <div class="tot big"><span>לתשלום</span><span>${ils(sub()+ship())}</span></div>
+  <label class="mil"><input type="checkbox" id="mil" ${mil?"checked":""}><span><b>אני חייל/ת או איש/אשת כוחות הביטחון</b><small>${CONFIG.milPct}% הנחה על המתנות. יש להציג תעודת חוגר, תעודת משרת/ת מילואים או תעודה מקבילה בעת המסירה.</small></span></label>
+  <div class="tot" id="coDisc" style="color:#0038b8;font-weight:700"></div>
+  <div class="tot big"><span>לתשלום</span><span id="coTot"></span></div>
   <button class="btn" type="submit">שליחת ההזמנה</button></form>`);
+  const upd=()=>{$("#coDisc").innerHTML=mil?`<span>הנחת חיילים וכוחות הביטחון (${CONFIG.milPct}%)</span><span>−${ils(disc())}</span>`:"";$("#coTot").textContent=ils(total())};upd();
+  $("#mil").addEventListener("change",e=>{mil=e.target.checked;upd()});
   $("#coWhen").textContent=eta();
   $("#coForm").addEventListener("submit",e=>{e.preventDefault();
     const id="YN-"+Date.now().toString().slice(-6),city=$("#cc").value;
     const lines=cart.map(i=>{const x=P.find(p=>p.id===i.id);return `• ${x.n} ×${i.q}${i.opt?" ("+i.opt+")":""} – ${ils(x.p*i.q)}`}).join("\n");
-    const msg=`הזמנה חדשה ביניב מתנות ${id}\n${lines}\nמשלוח: ${ship()?ils(ship()):"חינם"}\nסה״כ: ${ils(sub()+ship())}\nזמן אספקה: ${eta()}\n\nמזמין/ה: ${$("#cn").value} ${$("#cp").value}\nמקבל/ת: ${$("#rn").value}\n${city==="pickup"?"איסוף עצמי":city+", "+$("#ca").value}\nברכה: ${$("#cg").value||"-"}`;
+    const msg=`הזמנה חדשה ביניב מתנות ${id}\n${lines}\nמשלוח: ${ship()?ils(ship()):"חינם"}${mil?`\nהנחת חיילים וכוחות הביטחון ${CONFIG.milPct}%: −${ils(disc())} (תעודה תוצג במסירה)`:""}\nסה״כ: ${ils(total())}\nזמן אספקה: ${eta()}\n\nמזמין/ה: ${$("#cn").value} ${$("#cp").value}\nמקבל/ת: ${$("#rn").value}\n${city==="pickup"?"איסוף עצמי":city+", "+$("#ca").value}\nברכה: ${$("#cg").value||"-"}`;
     const wa=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
-    if(CONFIG.paymentUrl){location.href=CONFIG.paymentUrl+"?order="+id+"&sum="+(sub()+ship());return}
+    if(CONFIG.paymentUrl){location.href=CONFIG.paymentUrl+"?order="+id+"&sum="+total();return}
     mbox.innerHTML=`<button class="x" data-close aria-label="סגירה">×</button><div class="ok"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="#ffc93c"/><path d="M60 88C34 70 30 50 44 44c8-3 14 2 16 8 2-6 8-11 16-8 14 6 10 26-16 44z" fill="#e8336d"/></svg><h2>ההזמנה ${id} מוכנה</h2><p class="hint" style="font-size:16px;max-width:42ch">שלחו לנו את פרטי ההזמנה בוואטסאפ בלחיצה אחת. נאשר אותה ונשלח קישור לתשלום מאובטח.</p><a class="btn" href="${wa}" target="_blank" rel="noopener">שליחת ההזמנה בוואטסאפ</a></div>`;
-    cart=[];save();updCart();
+    cart=[];mil=false;save();updCart();
   });
 }
 function info(k){const T={terms:["תקנון ומדיניות החזרות","מתנות בהתאמה אישית מיוצרות במיוחד עבור הלקוח, ולכן לא ניתן לבטל אותן לאחר תחילת ההדפסה, בהתאם לחוק הגנת הצרכן. מוצר שהגיע פגום יוחלף ללא עלות. נוסח מלא של התקנון יתווסף לפני השקת החנות."],privacy:["מדיניות פרטיות","אנו משתמשים בפרטים שתמסרו רק לצורך הכנת ההזמנה ומשלוחה. פרטי כרטיס אשראי מעובדים אצל חברת הסליקה בלבד ואינם נשמרים באתר."],a11y:["הצהרת נגישות","האתר נבנה בהתאם להנחיות WCAG 2.1 ברמה AA: ניווט מלא במקלדת, ניגודיות צבעים, תמיכה בקוראי מסך והפחתת אנימציות לפי הגדרות המכשיר. נתקלתם בבעיה? כתבו לנו ונתקן."]}[k];openModal(`<div class="co"><h2>${T[0]}</h2><p style="font-size:17px">${T[1]}</p></div>`)}
